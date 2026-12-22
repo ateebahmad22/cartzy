@@ -23,7 +23,6 @@ export const metadata: Metadata = {
   description:
     'Cartzy is a bright, easy online store for tech, style, home and wellness finds. Honest prices, free shipping over $75 and secure Stripe checkout.',
   applicationName: 'Cartzy',
-  generator: 'v0.app',
   openGraph: {
     title: 'Cartzy — Shop smart, pay secure',
     description: 'Curated everyday picks in tech, style, home and wellness. Free shipping over $75.',
